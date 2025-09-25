@@ -1,0 +1,192 @@
+body {
+    font-family: 'Cursive', 'Georgia', serif; /* Choose a beautiful, elegant font */
+    /* More vibrant, multi-stop gradient for the background */
+    background: linear-gradient(135deg, #FFDAB9 0%, #FFB6C1 30%, #FFC0CB 60%, #ADD8E6 100%); /* Soft, romantic gradient with a touch of blue */
+    color: #4A4A4A; /* Soft dark grey for text */
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden; /* Prevent scrollbar from background animations */
+    position: relative; /* Needed for absolute positioning of effects */
+}
+
+/* Subtle starry/sparkle background effect */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top left, rgba(255,255,255,0.1) 1%, transparent 10%),
+                radial-gradient(circle at bottom right, rgba(255,255,255,0.1) 1%, transparent 10%);
+    background-size: 200px 200px;
+    animation: moveStars 60s linear infinite;
+    z-index: -2; /* Below the main container */
+}
+
+@keyframes moveStars {
+    from { background-position: 0 0; }
+    to { background-position: 200px 200px; } /* Adjust to match background-size */
+}
+
+
+.container {
+    background-color: rgba(255, 255, 255, 0.95); /* Slightly less transparent */
+    padding: 40px;
+    border-radius: 20px; /* Slightly more rounded */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); /* More pronounced shadow */
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 192, 203, 0.5); /* Subtle border for definition */
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    /* Gradient text for the main heading */
+    background: linear-gradient(to right, #8B0000, #FF4500, #FFD700); /* Red, Orange, Gold gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 3.5em; /* Slightly larger */
+    margin-bottom: 30px;
+    position: relative;
+    letter-spacing: 2px; /* A bit more spacing */
+}
+
+.header h1::after {
+    content: '💖✨'; /* Multiple hearts and a sparkle */
+    display: block;
+    font-size: 0.6em;
+    margin-top: 10px;
+    animation: pulse 1.5s infinite alternate, sparkle 1s infinite; /* Gentle pulsing and new sparkle animation */
+    color: #FF69B4; /* Ensure the emoji itself is colorful if possible, or provide a fallback color */
+}
+
+/* New sparkle animation for the heart */
+@keyframes sparkle {
+    0%, 100% { opacity: 1; text-shadow: 0 0 5px #FFD700, 0 0 10px #FFC0CB; }
+    50% { opacity: 0.8; text-shadow: none; }
+}
+
+.image-section img {
+    max-width: 100%;
+    border-radius: 15px; /* Slightly more rounded */
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* More pronounced shadow */
+    border: 5px solid #FFC0CB; /* Soft pink border, slightly thicker */
+    transition: transform 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+.image-section img:hover {
+    transform: scale(1.03) rotate(1deg); /* Slight zoom and rotate on hover */
+}
+
+.message-section p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #696969;
+}
+
+.message-section .closing {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8em; /* Slightly larger */
+    margin-top: 40px;
+    /* Gradient for the closing message */
+    background: linear-gradient(to right, #8B0000, #FF69B4, #FFD700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+#surpriseButton {
+    background-color: #FF69B4; /* Hot pink button */
+    color: white;
+    padding: 18px 30px; /* Larger padding */
+    border: none;
+    border-radius: 30px;
+    font-size: 1.2em; /* Larger font */
+    cursor: pointer;
+    margin-top: 30px;
+    transition: all 0.4s ease; /* Smooth transition for all properties */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden; /* For pseudo-element effects */
+}
+
+#surpriseButton::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    transition: 0.5s;
+}
+
+#surpriseButton:hover::before {
+    left: 100%;
+}
+
+#surpriseButton:hover {
+    background-color: #FF1493; /* Darker pink on hover */
+    transform: translateY(-3px) scale(1.05); /* More pronounced lift and slight scale */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#hiddenMessage {
+    margin-top: 25px; /* Slightly more space */
+    font-style: italic;
+    color: #A52A2A;
+    font-size: 1.2em; /* Slightly larger font */
+    padding: 20px; /* More padding */
+    background-color: #FFF0F5;
+    border-left: 8px solid #FF69B4; /* Thicker border */
+    border-radius: 10px; /* Rounded corners */
+    transition: max-height 0.7s ease-out, opacity 0.7s ease-out, transform 0.3s ease-out; /* Smooth reveal */
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(20px); /* Starts slightly lower */
+}
+
+#hiddenMessage.visible {
+    max-height: 200px; /* Adjust as needed for content */
+    opacity: 1;
+    transform: translateY(0); /* Slides up to position */
+}
+
+/* Keyframe animation for the heart */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+}
+
+/* Original background pattern is still good, let's make it a bit more subtle if needed or remove for simplicity */
+/* .container::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    right: -50px;
+    bottom: -50px;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="%23FFC0CB" fill-opacity="0.05" d="M0 0h100v100H0z"/><path fill="%23FFC0CB" fill-opacity="0.1" d="M0 0h50v50H0z"/><path fill="%23FFC0CB" fill-opacity="0.05" d="M50 50h50v50H50z"/></svg>');
+    opacity: 0.1;
+    z-index: -1;
+    animation: rotateBackground 60s linear infinite;
+} */
+
+@keyframes rotateBackground {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Importing Google Fonts for the new fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Dancing+Script:wght@400;700&family=Cursive&display=swap');

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌈 Happy Birthday, My Colorful Love, Meenal! 💖</title>
+    <!-- Import Google Fonts for a more creative look -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Pacifico&family=Quicksand:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #FF69B4;
+            --secondary-pink: #FF1493;
+            --accent-gold: #FFD700;
+            --text-dark: #333;
+            --text-soft-dark: #555;
+            --bg-light-pink: #FFD1DC;
+            --bg-light-blue: #B0E0E6;
+            --bg-light-yellow: #FFECB3;
+            --bg-light-purple: #C3B1E1;
+            --container-bg: rgba(255, 255, 255, 0.95);
+            --shadow-light: rgba(0, 0, 0, 0.15);
+            --shadow-medium: rgba(0, 0, 0, 0.2);
+            --shadow-strong: rgba(0, 0, 0, 0.25);
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif; /* Modern and friendly */
+            background: linear-gradient(135deg, var(--bg-light-pink) 0%, var(--bg-light-blue) 25%, var(--bg-light-yellow) 50%, var(--bg-light-purple) 75%, var(--bg-light-pink) 100%); /* Multi-color, soft rainbow gradient */
+            background-size: 400% 400%;
+            animation: backgroundGradient 15s ease infinite; /* Gentle, shifting background */
+            color: var(--text-dark); /* Darker text for contrast */
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden; /* Prevent horizontal scroll */
+            position: relative; /* Needed for absolute positioning of effects */
+        }
+
+        /* Subtle starry/sparkle background effect */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top left, rgba(255,255,255,0.1) 1%, transparent 10%),
+                        radial-gradient(circle at bottom right, rgba(255,255,255,0.1) 1%, transparent 10%);
+            background-size: 200px 200px;
+            animation: moveStars 60s linear infinite;
+            z-index: -2; /* Below the main container */
+        }
+
+        @keyframes moveStars {
+            from { background-position: 0 0; }
+            to { background-position: 200px 200px; } /* Adjust to match background-size */
+        }
+
+        @keyframes backgroundGradient {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        .container {
+            background-color: var(--container-bg); /* Slightly more opaque white container */
+            padding: 40px;
+            border-radius: 25px; /* More rounded corners */
+            box-shadow: 0 15px 40px var(--shadow-strong); /* Stronger shadow */
+            max-width: 850px;
+            margin: auto;
+            position: relative;
+            overflow: hidden;
+            border: 5px solid;
+            border-image: linear-gradient(45deg, var(--primary-pink), #8A2BE2, #00CED1, var(--accent-gold)) 1; /* Colorful border */
+            transform: scale(0.98); /* Slightly scale down for a subtle 'pop' effect */
+            animation: containerPop 1s ease-out forwards;
+        }
+
+        @keyframes containerPop {
+            0% { transform: scale(0.9); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif; /* Elegant font for main title */
+            /* Gradient text for the main heading */
+            background: linear-gradient(to right, #E91E63, var(--primary-pink), var(--accent-gold)); /* Pink to Gold gradient */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 3.8em; /* Larger title */
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.15); /* Soft shadow for text */
+            position: relative;
+            animation: textGlow 2s infinite alternate; /* Gentle glow effect */
+        }
+
+        @keyframes textGlow {
+            0% { text-shadow: 0 0 5px var(--primary-pink), 0 0 10px var(--secondary-pink); }
+            100% { text-shadow: 0 0 10px var(--secondary-pink), 0 0 20px var(--primary-pink); }
+        }
+
+        .header h1::after {
+            content: '✨💖✨'; /* More sparkling hearts */
+            display: block;
+            font-size: 0.5em;
+            margin-top: 10px;
+            animation: bounce 1s infinite alternate, sparkle 1.5s infinite; /* Bouncing effect and new sparkle animation */
+            color: var(--primary-pink); /* Ensure the emoji itself is colorful if possible, or provide a fallback color */
+        }
+        
+        /* New sparkle animation for the heart */
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; text-shadow: 0 0 5px var(--accent-gold), 0 0 10px var(--bg-light-pink); }
+            50% { opacity: 0.8; text-shadow: none; }
+        }
+
+        @keyframes bounce {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-5px); }
+        }
+
+        .image-section img {
+            max-width: 90%; /* Slightly smaller for more padding */
+            border-radius: 15px; /* More rounded image */
+            margin-bottom: 30px;
+            box-shadow: 0 8px 25px var(--shadow-strong);
+            border: 6px solid var(--bg-light-pink); /* Soft pink border */
+            transition: transform 0.3s ease-in-out; /* Smooth hover effect */
+        }
+
+        .image-section img:hover {
+            transform: scale(1.03) rotate(2deg); /* Slightly zoom and rotate on hover */
+        }
+
+        .message-section p {
+            font-size: 1.3em; /* Larger paragraph text */
+            line-height: 1.7;
+            margin-bottom: 25px;
+            color: var(--text-soft-dark); /* Slightly softer dark grey */
+            padding: 0 15px; /* Add some horizontal padding */
+        }
+
+        .message-section p:first-of-type {
+            font-weight: bold; /* Emphasize the first paragraph */
+            color: #4A4A4A;
+        }
+
+        .message-section .closing {
+            font-family: 'Dancing Script', cursive; /* Beautiful script font */
+            font-size: 2em; /* Even larger closing text */
+            margin-top: 40px;
+            /* Gradient for the closing message */
+            background: linear-gradient(to right, #C2185B, var(--primary-pink), var(--accent-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+
+        #surpriseButton {
+            background: linear-gradient(45deg, var(--primary-pink), var(--secondary-pink)); /* Pink gradient button */
+            color: white;
+            padding: 18px 30px;
+            border: none;
+            border-radius: 40px; /* Very rounded pill shape */
+            font-size: 1.2em;
+            cursor: pointer;
+            margin-top: 40px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px var(--shadow-strong);
+            letter-spacing: 1px;
+            font-weight: bold;
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden; /* For pseudo-element effects */
+        }
+
+        #surpriseButton::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: 0.5s;
+        }
+
+        #surpriseButton:hover::before {
+            left: 100%;
+        }
+
+        #surpriseButton:hover {
+            background: linear-gradient(45deg, var(--secondary-pink), #C2185B); /* Darker pink gradient on hover */
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        #hiddenMessage {
+            margin-top: 30px;
+            font-style: italic;
+            color: #880E4F; /* Deep ruby red for hidden message */
+            font-size: 1.25em;
+            padding: 20px;
+            background-color: #FFF0F5; /* Light blush background */
+            border-left: 8px solid var(--primary-pink); /* Thicker, vibrant border */
+            border-radius: 10px;
+            transition: max-height 0.7s ease-out, opacity 0.7s ease-out, transform 0.7s ease-out; /* Smoother, animated reveal */
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(20px); /* Starts slightly below */
+        }
+
+        #hiddenMessage.visible {
+            max-height: 300px; /* Adjust as needed for content */
+            opacity: 1;
+            transform: translateY(0); /* Slides into place */
+        }
+
+        /* Confetti effect (optional, but very colorful!) */
+        .confetti-piece {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: var(--bg-light-pink); /* Start color */
+            top: -10px;
+            opacity: 0;
+            animation: fall 5s infinite;
+            border-radius: 50%;
+        }
+
+        .confetti-piece:nth-child(2n) { background-color: var(--bg-light-blue); animation-delay: 0.5s; }
+        .confetti-piece:nth-child(3n) { background-color: var(--bg-light-yellow); animation-delay: 1s; }
+        .confetti-piece:nth-child(4n) { background-color: var(--bg-light-purple); animation-delay: 1.5s; }
+        .confetti-piece:nth-child(5n) { background-color: var(--primary-pink); animation-delay: 2s; }
+        .confetti-piece:nth-child(6n) { background-color: #8A2BE2; animation-delay: 2.5s; }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+                left: var(--start-left);
+            }
+            100% {
+                transform: translateY(100vh) rotate(720deg);
+                opacity: 0;
+                left: var(--end-left);
+            }
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+            }
+            .header h1 {
+                font-size: 2.8em;
+            }
+            .message-section p {
+                font-size: 1.1em;
+            }
+            .message-section .closing {
+                font-size: 1.6em;
+            }
+            #surpriseButton {
+                padding: 15px 25px;
+                font-size: 1em;
+            }
+            #hiddenMessage {
+                font-size: 1.1em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 2.2em;
+            }
+            .message-section p {
+                font-size: 1em;
+            }
+            .message-section .closing {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Happy Birthday Dear!</h1>
+        </div>
+        <div class="image-section">
+            <!-- IMPORTANT: Replace the 'src' attribute below with the actual URL of your romantic image! -->
+            <img src="1.jpg" alt="A romantic birthday moment for Meenal">
+        </div>
+        <div class="message-section">
+            <p style="color: purple">Dear Sweetheart 🤍
+Happy Birthday dear🥳 Today is all about only you — the beautiful lady who came into my life and changed it in the most amazing way🙂. I know things haven’t been always perfect , and I can feel the distance between both of us that’s crept in🥲.
+Gulabo🥰 maf meri galtiyo krna
+Agr meri kisi bhi harkato se pyar kshanik aapko hurt Kiya ho🥹.</p>
+<p style="color: red"><b>
+Milne ke dauran lga tha you deserve better than me , but now I correctly know the only I deserve you 💕 more tha anything.
+You are the only one who is made for me and me only 🙈, Every smile of yours brightens my sleeping dreams🙂.</b></p>
+<p style="color: blue"><b>
+Every moment with you become a unforgotten memory , every action with related to you made my day 🤗.I hold close to my heart. From the little things like your laugh, to the big things like your dreams .
+</b></p>
+<p style="color: #E75480"><b>
+I know I didn't always expressed it well, but I love you deeply❤️. You’re not just my girlfriend — you're my best wifey,friend,Gulabo,Biloti, moti ,peace, favorite person, 🥰.
+</b></p>
+            <p class="closing">Forever enchanted by you,<br>Shivam</p>
+            <button id="surpriseButton">My Sweet Calorie...!</button>
+            <div id="hiddenMessage">
+                <p>The girl who stole my heart. May this year bring you the happiness you deserve, the peace you seek, and the love🥰...</p>
+               <img src="sw.png" width="200" height="150" alt="A romantic birthday moment for Meenal"><br><br><br>
+</div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Confetti generation
+            const container = document.body; // Confetti over the whole body
+            for (let i = 0; i < 50; i++) { // Generate 50 confetti pieces
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti-piece');
+                confetti.style.setProperty('--start-left', `${Math.random() * 100}vw`);
+                confetti.style.setProperty('--end-left', `${Math.random() * 100}vw`);
+                confetti.style.animationDelay = `${Math.random() * 5}s`; // Stagger animation
+                confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 75%)`; // Random color
+                container.appendChild(confetti);
+            }
+
+            // Button and hidden message logic
+            const surpriseButton = document.getElementById('surpriseButton');
+            const hiddenMessage = document.getElementById('hiddenMessage');
+
+            surpriseButton.addEventListener('click', function() {
+                hiddenMessage.classList.toggle('visible');
+                if (hiddenMessage.classList.contains('visible')) {
+                    surpriseButton.textContent = "My Sweet Calorie...!";
+                } else {
+                    surpriseButton.textContent = "Click for a rainbow kiss!";
+                }
+            });
+        });
+    </script>
+</body>
+</html>
